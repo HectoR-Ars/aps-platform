@@ -1,10 +1,10 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import Layout from './components/Layout'
-import Home from './pages/Home'
-import Services from './pages/Services'
-import Solutions from './pages/Solutions'
-import Cases from './pages/Cases'
-import Contact from './pages/Contact'
+import Layout from './Layout'
+import Home from './Home'
+import Services from './Services'
+import Solutions from './Solutions'
+import Cases from './Cases'
+import Contact from './Contact'
 
 export default function App() {
   return (
